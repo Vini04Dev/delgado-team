@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Delgado Team | Brazilian Jiu-Jitsu em Minas Gerais</title>
+    <meta name="description" content="Conheça a escola de jiu-jitsu do Sensei Renato Delgado, as turmas e os locais de treino da Delgado Team em Minas Gerais." />
+    <link rel="preload" href="fontes/barlow.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fontes/geist-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="icon" href="imagens/icone.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="estilos.css" />
+    <script defer src="js/contato.js"></script>
+    <script defer src="js/textos.js"></script>
+    <script defer src="js/interacoes.js"></script>
+    <script defer src="js/abertura.js"></script>
+    <script type="module" src="js/combate.js"></script>
+    <script type="module" src="js/point-bust.js"></script>
+    <script type="module" src="js/cenas.js"></script>
+  </head>
+  <body id="inicio">
+    <a href="#principal" class="skip">Ir para o conteúdo</a>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <symbol id="marca" viewBox="0 0 72 72">
+          <path d="M60 18A31 31 0 1 1 46 6" stroke="currentColor" stroke-width="3" fill="none" />
+          <path d="M49 7Q55 10 59 15" stroke="#ed202c" stroke-width="4" />
+          <path
+            fill="currentColor"
+            fill-rule="evenodd"
+            d="M8 32L18 25 19 21 27 17 25 13 36 15Q45 12 52 19L45 18Q58 23 59 38L53 30Q56 46 38 57L43 48Q34 56 18 59Q37 48 32 39L25 46 27 37 22 35 16 37 17 41 12 39ZM18 27L26 24 23 28ZM30 17L35 22 38 17 41 19 36 27ZM41 24Q53 34 37 48Q47 33 41 24M31 28L35 30 39 26 36 37Z"
+          />
+          <path d="M16 44L23 39 21 45 26 43 18 52Z" fill="currentColor" />
+        </symbol>
+        <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" /></symbol>
+      </defs>
+    </svg>
+
+    <!-- Barra -->
+    <header class="barra">
+      <div class="barra-inner">
+        <nav class="barra-links" aria-label="Principal"><a href="#equipe">A equipe</a><a href="#historia">História</a><a href="#turmas">Turmas</a></nav>
+        <details class="mobile-menu">
+          <summary aria-label="Menu"><span></span><span></span></summary>
+          <nav aria-label="Menu">
+            <a href="#equipe">A equipe</a><a href="#historia">História</a><a href="#turmas">Turmas</a><a href="#faixas">Faixas</a><a href="#galeria">Galeria</a><a href="#duvidas">Dúvidas</a>
+          </nav>
+        </details>
+        <a href="#topo" class="brand" aria-label="Delgado Team, início"
+          ><svg class="marca" viewBox="-2 -2 74 74" aria-hidden="true">
+            <path class="marca-circulo" pathLength="1" d="M60 18A31 31 0 1 1 46 6" stroke="currentColor" stroke-width="3" fill="none" />
+            <path class="marca-traco" d="M49 7Q55 10 59 15" stroke="#ed202c" stroke-width="4" fill="none" />
+            <g class="marca-leao">
+              <path
+                fill="currentColor"
+                fill-rule="evenodd"
+                d="M8 32L18 25 19 21 27 17 25 13 36 15Q45 12 52 19L45 18Q58 23 59 38L53 30Q56 46 38 57L43 48Q34 56 18 59Q37 48 32 39L25 46 27 37 22 35 16 37 17 41 12 39ZM18 27L26 24 23 28ZM30 17L35 22 38 17 41 19 36 27ZM41 24Q53 34 37 48Q47 33 41 24M31 28L35 30 39 26 36 37Z"
+              />
+              <path d="M16 44L23 39 21 45 26 43 18 52Z" fill="currentColor" />
+            </g></svg
+          ><span class="brand-nome"
+            ><span>Delgado Team<small>Brazilian Jiu-Jitsu</small></span></span
+          ></a
+        >
+        <nav class="barra-links barra-fim" aria-label="Mais"><a href="#galeria">Galeria</a><a href="#duvidas">Dúvidas</a><a class="button outline" href="#unidades">Ver unidades</a></nav>
+        <a class="button outline barra-curta" href="#unidades">Unidades</a>
+      </div>
+    </header>
+
+    <!-- Abertura -->
+    <div class="abertura" aria-hidden="true"><span class="abertura-dica">Role para entrar</span></div>
+    <main id="principal">
+      <!-- Hero -->
+      <section class="hero" id="topo" aria-labelledby="nome-equipe">
+        <figure class="hero-art">
+          <div class="portrait">
+            <img class="active" src="imagens/treino-claro.jpg" alt="Dois praticantes de jiu-jitsu disputam a pegada" fetchpriority="high" />
+            <img src="imagens/foto2.jpg" alt="Duas atletas praticam a guarda no solo" />
+            <img src="imagens/foto3.jpg" alt="Turma reunida no tatame" />
+          </div>
+        </figure>
+        <div class="wrap hero-wrap">
+          <div class="hero-intro">
+            <p class="kicker">Brazilian Jiu-Jitsu</p>
+            <h1 id="nome-equipe">Delgado<br /><em>Team</em></h1>
+            <p class="hero-summary">
+              Escola de jiu-jitsu do Sensei Renato Delgado.<br />
+              Treinos para crianças e adultos em Minas Gerais.
+            </p>
+            <a href="#unidades" class="button button-primary"
+              >Quero fazer uma aula experimental <svg class="ico" aria-hidden="true"><use href="#arrow" /></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- A equipe -->
+      <section class="numbers wrap block" id="equipe">
+        <p class="kicker">A equipe</p>
+        <h2>Com quem você vai treinar?</h2>
+        <ul class="numbers-grid">
+          <li><button type="button" aria-pressed="true">Primeira aula</button></li>
+          <li><button type="button" aria-pressed="false">Infantil</button></li>
+          <li><button type="button" aria-pressed="false">Já treino</button></li>
+        </ul>
+        <div class="after-click split">
+          <div class="after-click-copy" aria-live="polite">
+            <h3>Começando do zero</h3>
+            <p>Você pode chegar sem conhecer uma posição. O professor demonstra o movimento e você pratica com um colega, no seu ritmo.</p>
+            <a class="line-link" href="#unidades">Escolher onde treinar</a>
+          </div>
+          <figure class="after-click-scene"><img loading="lazy" src="imagens/foto2.jpg" alt="Treino em dupla" /></figure>
+        </div>
+      </section>
+
+      <!-- História -->
+      <section class="road block" id="historia">
+        <div class="wrap road-layout">
+          <header>
+            <p class="kicker">Nossa história</p>
+            <h2>Sensei<br />Renato Delgado</h2>
+            <p>Faixa-preta 3º grau e fundador da Delgado Team.</p>
+            <div class="bjj-animation" aria-hidden="true"><canvas></canvas></div>
+          </header>
+          <div class="plates">
+            <article class="step-summary">
+              <b>2008</b>
+              <h3>Os primeiros treinos</h3>
+              <p>Renato começa a praticar jiu-jitsu. Anos depois, a experiência no tatame também passa a fazer parte do seu trabalho como instrutor de defesa pessoal policial.</p>
+            </article>
+            <article class="step-summary">
+              <b>2016</b>
+              <h3>A faixa-preta</h3>
+              <p>Oito anos depois do primeiro treino, Renato recebe a faixa-preta. Como professor, ele ensina os alunos a observar os detalhes de cada posição.</p>
+            </article>
+            <article class="step-summary">
+              <b>2019</b>
+              <h3>Jiu-jitsu em Igarapé</h3>
+              <p>
+                Um aluno faixa-roxa da Delgado Team cria um projeto de jiu-jitsu gratuito em parceria com a Polícia Militar. Crianças de Igarapé aprendem as primeiras posições por meio de
+                brincadeiras.
+              </p>
+            </article>
+            <article class="step-summary">
+              <b>Hoje</b>
+              <h3>A tradição continua</h3>
+              <p>Renato ensina no CT Tubarão, em São Sebastião do Paraíso. Em Igarapé, a equipe reúne professores, alunos e projetos sociais em treinos de graduação.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Turmas -->
+      <section class="solutions wrap block" id="turmas">
+        <header class="solutions-heading">
+          <p class="kicker">Turmas</p>
+          <h2>Encontre sua turma</h2>
+        </header>
+        <div class="solution-carousel">
+          <div class="solution-controls">
+            <div class="tabs"><button type="button" data-slide="0">Adultos</button><button type="button" data-slide="1">Kids</button><button type="button" data-slide="2">Feminino</button></div>
+            <span data-status></span><button type="button" data-prev aria-label="Turma anterior">←</button><button type="button" data-next aria-label="Próxima turma">→</button>
+          </div>
+          <div class="solution-track" tabindex="0" aria-label="Turmas de jiu-jitsu">
+            <article class="solution-panel">
+              <img src="imagens/foto2.jpg" loading="lazy" alt="Prática de guarda" />
+              <div>
+                <h3>Jiu-jitsu adulto</h3>
+                <p>Da primeira pegada ao treino de luta, você aprende a controlar posições e a reconhecer a hora de se mover.</p>
+                <ul>
+                  <li>Treinos em dupla</li>
+                  <li>Fundamentos e finalizações</li>
+                </ul>
+                <a href="#unidades">Consultar horários ↗</a>
+              </div>
+            </article>
+            <article class="solution-panel">
+              <img src="imagens/foto1.jpg" loading="lazy" alt="Crianças ouvindo a explicação do treino" />
+              <div>
+                <h3>Jiu-jitsu kids</h3>
+                <p>Na turma infantil, a brincadeira faz parte da aula. As crianças aprendem a ouvir o colega e a controlar os movimentos.</p>
+                <ul>
+                  <li>Atividades de concentração e equilíbrio</li>
+                  <li>Convivência e autonomia</li>
+                </ul>
+                <a href="#unidades">Consultar idades e horários ↗</a>
+              </div>
+            </article>
+            <article class="solution-panel">
+              <img src="imagens/treino.jpg" loading="lazy" alt="Pegada na gola do quimono" />
+              <div>
+                <h3>Treino feminino</h3>
+                <p>O núcleo de Igarapé e São Joaquim de Bicas divulga encontros de treino feminino. Fale com a equipe para saber quando participar.</p>
+                <ul>
+                  <li>Prática de jiu-jitsu em grupo</li>
+                  <li>Participação combinada com a unidade</li>
+                </ul>
+                <a href="#unidades">Consultar próximas turmas ↗</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Posições em 2D (conteúdo em js/posicoes.js) -->
+      <section class="combate" id="combate" aria-label="Sete posições do jiu-jitsu">
+        <div class="combate-palco">
+          <div class="combate-arte" aria-hidden="true"></div>
+          <div class="combate-lamina" aria-hidden="true"></div>
+          <div class="wrap combate-textos"></div>
+          <div class="combate-passos" role="group" aria-label="Posições"></div>
+        </div>
+      </section>
+
+      <!-- A guarda -->
+      <section class="workout block">
+        <div class="wrap split">
+          <header class="differences-intro">
+            <p class="kicker">No tatame</p>
+            <h2>O que é a guarda?</h2>
+            <p>Quem está por baixo usa as pernas para controlar a distância. Explore a posição para entender o papel de cada atleta.</p>
+          </header>
+          <div class="sheet">
+            <div class="position">
+              <img loading="lazy" src="imagens/foto2.jpg" alt="Atleta de branco faz guarda contra atleta de preto" /><button type="button" aria-label="Atleta de preto" aria-pressed="false">1</button
+              ><button type="button" aria-label="Atleta de branco" aria-pressed="true">2</button>
+            </div>
+            <p aria-live="polite">De branco, a atleta usa as pernas para manter espaço e impedir que a colega avance.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Faixas em 3D (js/faixa3d.js) -->
+      <section class="faixas" id="faixas">
+        <header class="wrap faixas-topo">
+          <p class="kicker">Tradição do jiu-jitsu</p>
+          <h2>De professor para aluno</h2>
+          <p>No jiu-jitsu brasileiro, a faixa marca uma etapa do aprendizado. A cada graduação, o professor reconhece o que o aluno aprendeu ao longo dos treinos.</p>
+        </header>
+        <div class="faixas-trilho">
+          <div class="faixas-palco">
+            <canvas aria-hidden="true"></canvas>
+            <ol class="wrap faixas-textos">
+              <li>
+                <h3>Branca</h3>
+                <p>O começo. Você aprende a se movimentar, a reconhecer posições e a cuidar do parceiro de treino.</p>
+              </li>
+              <li>
+                <h3>Azul</h3>
+                <p>Você começa a conectar as defesas que aprendeu com raspagens e ataques.</p>
+              </li>
+              <li>
+                <h3>Roxa</h3>
+                <p>Você já reconhece as posições em que prefere lutar e combina técnicas para chegar até elas.</p>
+              </li>
+              <li>
+                <h3>Marrom</h3>
+                <p>Pequenos ajustes na pegada e na distribuição do peso fazem diferença no seu jogo.</p>
+              </li>
+              <li>
+                <h3>Preta</h3>
+                <p>O aprendizado continua. Muitos atletas também passam a orientar quem está chegando ao tatame.</p>
+              </li>
+            </ol>
+            <div class="faixas-cores" role="group" aria-label="Faixas adultas">
+              <button type="button" aria-pressed="true">Branca</button><button type="button" aria-pressed="false">Azul</button><button type="button" aria-pressed="false">Roxa</button
+              ><button type="button" aria-pressed="false">Marrom</button><button type="button" aria-pressed="false">Preta</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- só aparece dentro da galeria -->
+      <img hidden class="belt-detail" src="imagens/foto0.jpg" loading="lazy" alt="Detalhe do nó da faixa-preta" />
+
+      <!-- Galeria -->
+      <section class="in-gym" id="galeria">
+        <div class="gym-grid">
+          <header>
+            <p class="kicker">Galeria</p>
+            <h2>Dentro do dojô</h2>
+          </header>
+          <button type="button" class="film" aria-label="Abrir galeria de treinos"><img src="imagens/foto3.jpg" loading="lazy" alt="Turma no tatame" /><span>Ver fotos ↗</span></button>
+        </div>
+      </section>
+      <dialog aria-label="Galeria de treinos">
+        <button type="button" class="close" aria-label="Fechar galeria">×</button><img src="imagens/foto3.jpg" alt="Treino de jiu-jitsu" />
+        <div><button type="button" data-back aria-label="Anterior">←</button><span aria-live="polite"></span><button type="button" data-forward aria-label="Próxima">→</button></div>
+      </dialog>
+
+      <!-- Unidades (contatos em js/contato.js) -->
+      <section class="contact block" id="unidades">
+        <div class="wrap contact-grid">
+          <div class="bio">
+            <p class="kicker">Aula experimental</p>
+            <h2>Onde você quer treinar?</h2>
+            <p>Escolha a região e peça os horários pelo Instagram. A equipe combina a primeira aula com você.</p>
+          </div>
+          <div id="locais"></div>
+        </div>
+      </section>
+
+      <!-- Dúvidas -->
+      <section class="faq wrap block" id="duvidas">
+        <div class="faq-heading">
+          <p class="kicker">Dúvidas</p>
+          <h2>Antes do treino</h2>
+          <p>Não achou sua resposta? <a href="#unidades">Fale com a unidade mais perto de você.</a></p>
+        </div>
+        <div class="faq-list">
+          <details name="duvidas" open>
+            <summary>Posso começar sem experiência?</summary>
+            <p>Sim. A equipe recebe iniciantes. Ao falar com a unidade, avise que será seu primeiro contato com o jiu-jitsu.</p>
+          </details>
+          <details name="duvidas">
+            <summary>Tem aula para crianças?</summary>
+            <p>Sim, o núcleo de Igarapé e São Joaquim de Bicas divulga treinos infantis. Informe a idade da criança para consultar a turma mais adequada.</p>
+          </details>
+          <details name="duvidas">
+            <summary>Preciso levar quimono?</summary>
+            <p>Antes de ir, pergunte à unidade se ela empresta quimono para a aula experimental e qual roupa usar no primeiro treino.</p>
+          </details>
+          <details name="duvidas">
+            <summary>Quanto custa a aula experimental?</summary>
+            <p>Escolha a unidade e consulte o valor e a disponibilidade diretamente com a equipe. <a href="#unidades">Ver contatos</a></p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+      <div class="wrap">
+        <div class="rodape-grade">
+          <div class="rodape-marca">
+            <a href="#topo" class="brand" aria-label="Delgado Team, voltar ao início"
+              ><svg aria-hidden="true"><use href="#marca" /></svg><span>Delgado Team<small>Brazilian Jiu-Jitsu</small></span></a
+            >
+            <p>Escola de jiu-jitsu do Sensei Renato Delgado, com treinos para crianças e adultos em Minas Gerais.</p>
+          </div>
+          <div>
+            <h3>Onde treinar</h3>
+            <ul id="rodape-unidades"></ul>
+          </div>
+          <nav aria-label="Rodapé">
+            <h3>Navegue</h3>
+            <ul>
+              <li><a href="#equipe">A equipe</a></li>
+              <li><a href="#historia">História</a></li>
+              <li><a href="#turmas">Turmas</a></li>
+              <li><a href="#faixas">Faixas</a></li>
+              <li><a href="#galeria">Galeria</a></li>
+              <li><a href="#duvidas">Dúvidas</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="rodape-fim"><span>© 2026 Delgado Team</span><a href="#topo">Voltar ao topo</a></div>
+      </div>
+    </footer>
+  </body>
+</html>
