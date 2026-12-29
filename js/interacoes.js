@@ -18,15 +18,19 @@
     $('summary', menu).focus();
   });
 
-  /* ---------- fotos da abertura: trocam sozinhas a cada 4s ---------- */
+  /* ---------- fotos da abertura: trocam a cada 4s, contados só com elas à vista ---------- */
   const fotos = $$('.portrait img');
-  let fotoAtual = 0;
+  let fotoAtual = 0,
+    segundos = 0;
   if (!calmo.matches)
     setInterval(() => {
-      if (document.hidden || scrollY > innerHeight * 2.2) return;
+      const aVista = scrollY > innerHeight * 0.4 && scrollY < innerHeight * 2.2;
+      segundos = !document.hidden && aVista ? segundos + 1 : 0;
+      if (segundos < 4) return;
+      segundos = 0;
       fotoAtual = (fotoAtual + 1) % fotos.length;
       fotos.forEach((foto, i) => foto.classList.toggle('active', i === fotoAtual));
-    }, 4000);
+    }, 1000);
 
   /* ---------- turmas: carrossel ---------- */
   const carrossel = $('.solution-carousel'),
