@@ -1,4 +1,4 @@
-/* Atleta em pontos, na seção História. Adaptado de Point Bust Template (MIT, ver point-bust-LICENSE.txt), sem React. */
+/* Sensei em pontos, na seção História. Adaptado de Point Bust Template (MIT, ver point-bust-LICENSE.txt), sem React. */
 function clamp01(x) {
   return x < 0 ? 0 : x > 1 ? 1 : x;
 }
@@ -100,10 +100,10 @@ new IntersectionObserver(([entry]) => {
 }).observe(stage);
 resize();
 
-// lê o brilho de atleta.jpg (fundo preto) e cria um ponto para cada trecho claro; trocar a foto troca a figura
+// lê o brilho de sensei-pontos.jpg (fundo preto) e cria um ponto para cada trecho claro; trocar a foto troca a figura
 async function makeCloud() {
   const image = new Image();
-  image.src = 'imagens/atleta.jpg';
+  image.src = 'imagens/sensei-pontos.jpg';
   await image.decode();
   const map = document.createElement('canvas');
   map.width = image.naturalWidth;
@@ -235,7 +235,7 @@ function canvasCloud({ positions, random, light, pitch }) {
       const spread = (1 - intro) * height + Math.sin(Math.PI * burst) * w * 0.94;
       const px = ((mouse.tx + 1) * w) / 2,
         py = ((1 - mouse.ty) * h) / 2;
-      ctx.fillStyle = '#0b0b0d';
+      ctx.fillStyle = '#f2f2f2';
       for (let j = 0, i = 0; j < positions.length; j += 3, i++) {
         const dx = positions[j],
           dy = positions[j + 1],
@@ -248,7 +248,7 @@ function canvasCloud({ positions, random, light, pitch }) {
           sx += (sx - px) * push;
           sy += (sy - py) * push;
         }
-        ctx.globalAlpha = (1 - light[i] * 0.96) * seg(dy, -1, -0.62) * intro;
+        ctx.globalAlpha = light[i] * seg(dy, -1, -0.62) * intro;
         ctx.fillRect(sx, sy, size * 0.87, size * 0.87);
       }
     }
