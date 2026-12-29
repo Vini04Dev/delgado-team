@@ -168,15 +168,15 @@
     {
       titulo: 'Para os pequenos',
       texto: 'Seu filho aprende a se movimentar no tatame por meio de brincadeiras. Consulte as idades atendidas em cada turma.',
-      foto: 'imagens/foto1.jpg',
-      alt: 'Crianças em aula'
+      foto: 'imagens/infantil.jpg',
+      alt: 'Duas crianças se cumprimentam no tatame'
     },
     {
       titulo: 'Para quem já treina',
       texto:
         'Conte ao professor há quanto tempo treina e o que quer aperfeiçoar. A equipe ajuda a encontrar a turma adequada à sua graduação.',
-      foto: 'imagens/foto3.jpg',
-      alt: 'Alunos no tatame'
+      foto: 'imagens/treino.jpg',
+      alt: 'Dois praticantes no treino de solo'
     }
   ];
   escolher('.numbers-grid button', i => {
@@ -190,7 +190,7 @@
   /* ---------- o que é a guarda ---------- */
   const explicacao = $('.sheet p');
   const papeis = [
-    'De preto, a atleta busca passar pelas pernas da colega para chegar ao lado do tronco. Esse movimento se chama passagem de guarda.',
+    'De branco, a atleta busca passar pelas pernas da colega para chegar ao lado do tronco. Esse movimento se chama passagem de guarda.',
     explicacao.textContent
   ];
   escolher('.position button', i => {
